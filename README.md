@@ -40,7 +40,7 @@ EcoAgent Pro goes beyond analysis. It provides:
 
 ---
 
-## 🏗️ Architecture Overview
+## Architecture Overview
 
 User Upload → Streamlit Frontend → Amazon Bedrock (Nova 2 Lite) → Carbon Analysis Engine → Action Recommendations  
 
@@ -51,7 +51,7 @@ Infrastructure Stack:
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Component | Technology |
 |------------|------------|
